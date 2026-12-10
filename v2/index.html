@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Painel v2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top-bar">
+    <div class="top-bar-left">
+      <a href="../index.html" class="back-link">← v1</a>
+      <span class="app-title">Painel de Preços</span>
+    </div>
+    <span class="app-version">v2</span>
+  </header>
+
+  <nav class="tab-nav" id="tab-nav">
+    <button class="tab-btn active" data-tab="bellcorpus">Bell Corpus</button>
+    <button class="tab-btn" data-tab="glamour">Glamour</button>
+    <button class="tab-btn" data-tab="depile">Depile Plus</button>
+    <button class="tab-btn" data-tab="panini">Panini</button>
+    <button class="tab-btn" data-tab="copag">Copag</button>
+    <button class="tab-btn" data-tab="spkids">SP Kids</button>
+    <button class="tab-btn" data-tab="lencol">Lençol</button>
+    <button class="tab-btn" data-tab="embare">Embare</button>
+    <button class="tab-btn" data-tab="kikakau">Ki Kakau</button>
+    <button class="tab-btn" data-tab="kits">Kits</button>
+    <button class="tab-btn" data-tab="internet">Internet</button>
+    <button class="tab-btn" data-tab="outros">Outros</button>
+  </nav>
+
+  <!-- Bell Corpus -->
+  <section class="tab-panel active" id="panel-bellcorpus">
+    <div class="panel-header">
+      <div class="search-wrap">
+        <input type="search" id="busca-bell" placeholder="Buscar produto…" autocomplete="off">
+        <button class="clear-btn hidden" id="clear-bell">✕</button>
+      </div>
+      <div class="filter-row" id="filtros-bell">
+        <button class="filter-btn active" data-cat="todas">Todas</button>
+        <button class="filter-btn" data-cat="Bababell">Bababell</button>
+        <button class="filter-btn" data-cat="Fruit Bell">Fruit Bell</button>
+        <button class="filter-btn" data-cat="Géis &amp; Pomadas">Géis &amp; Pomadas</button>
+        <button class="filter-btn" data-cat="Corpo &amp; Saúde">Corpo &amp; Saúde</button>
+        <button class="filter-btn" data-cat="Cabelos">Cabelos</button>
+      </div>
+      <div class="contagem" id="contagem-bell"></div>
+    </div>
+    <div class="product-grid" id="grid-bell"></div>
+    <div class="vazio hidden" id="vazio-bell">Nenhum produto encontrado.</div>
+  </section>
+
+  <!-- Glamour -->
+  <section class="tab-panel" id="panel-glamour">
+    <div class="panel-header">
+      <div class="search-wrap">
+        <input type="search" id="busca-glamour" placeholder="Buscar produto…" autocomplete="off">
+        <button class="clear-btn hidden" id="clear-glamour">✕</button>
+      </div>
+      <div class="filter-row" id="filtros-glamour">
+        <button class="filter-btn active" data-cat="todos">Todos</button>
+        <button class="filter-btn" data-cat="hidratacao">Hidratação</button>
+        <button class="filter-btn" data-cat="liso">Liso</button>
+        <button class="filter-btn" data-cat="cachos">Cachos</button>
+        <button class="filter-btn" data-cat="nutricao">Nutrição</button>
+        <button class="filter-btn" data-cat="crescimento">Crescimento</button>
+        <button class="filter-btn" data-cat="tratamento">Tratamento</button>
+        <button class="filter-btn" data-cat="perfume">Perfume</button>
+      </div>
+      <div class="contagem" id="contagem-glamour"></div>
+    </div>
+    <div class="product-grid" id="grid-glamour"></div>
+    <div class="vazio hidden" id="vazio-glamour">Nenhum produto encontrado.</div>
+  </section>
+
+  <!-- Depile Plus -->
+  <section class="tab-panel" id="panel-depile">
+    <div class="panel-header">
+      <div class="search-wrap">
+        <input type="search" id="busca-depile" placeholder="Buscar produto…" autocomplete="off">
+        <button class="clear-btn hidden" id="clear-depile">✕</button>
+      </div>
+      <div class="filter-row" id="filtros-depile">
+        <button class="filter-btn active" data-cat="todas">Todas</button>
+        <button class="filter-btn" data-cat="cera600">Cera 600g</button>
+        <button class="filter-btn" data-cat="cera290">Cera 290g</button>
+        <button class="filter-btn" data-cat="rollon">Roll-on</button>
+        <button class="filter-btn" data-cat="barra">Barra</button>
+        <button class="filter-btn" data-cat="papel">Papel</button>
+        <button class="filter-btn" data-cat="espatula">Espátula</button>
+        <button class="filter-btn" data-cat="folhas">Folhas</button>
+        <button class="filter-btn" data-cat="parafina">Parafina</button>
+        <button class="filter-btn" data-cat="diversos">Diversos</button>
+      </div>
+      <div class="contagem" id="contagem-depile"></div>
+    </div>
+    <div class="product-grid grid-list" id="grid-depile"></div>
+    <div class="vazio hidden" id="vazio-depile">Nenhum produto encontrado.</div>
+  </section>
+
+  <!-- Panini -->
+  <section class="tab-panel" id="panel-panini">
+    <div class="panel-header">
+      <div class="search-wrap">
+        <input type="search" id="busca-panini" placeholder="Buscar produto…" autocomplete="off">
+        <button class="clear-btn hidden" id="clear-panini">✕</button>
+      </div>
+      <div class="contagem" id="contagem-panini"></div>
+    </div>
+    <div class="product-grid" id="grid-panini"></div>
+    <div class="vazio hidden" id="vazio-panini">Nenhum produto encontrado.</div>
+  </section>
+
+  <!-- Copag -->
+  <section class="tab-panel" id="panel-copag">
+    <div class="panel-header">
+      <div class="search-wrap">
+        <input type="search" id="busca-copag" placeholder="Buscar produto…" autocomplete="off">
+        <button class="clear-btn hidden" id="clear-copag">✕</button>
+      </div>
+      <div class="contagem" id="contagem-copag"></div>
+    </div>
+    <div class="product-grid" id="grid-copag"></div>
+    <div class="vazio hidden" id="vazio-copag">Nenhum produto encontrado.</div>
+  </section>
+
+  <!-- SP Kids -->
+  <section class="tab-panel" id="panel-spkids">
+    <div class="panel-header">
+      <div class="search-wrap">
+        <input type="search" id="busca-spkids" placeholder="Buscar produto…" autocomplete="off">
+        <button class="clear-btn hidden" id="clear-spkids">✕</button>
+      </div>
+      <div class="filter-row" id="filtros-spkids">
+        <button class="filter-btn active" data-cat="todas">Todas</button>
+        <button class="filter-btn" data-cat="Pokémon">Pokémon</button>
+        <button class="filter-btn" data-cat="Baralhos">Baralhos</button>
+        <button class="filter-btn" data-cat="Figurinhas &amp; Stickers">Figurinhas</button>
+        <button class="filter-btn" data-cat="Pastas Sabores">Pastas Sabores</button>
+        <button class="filter-btn" data-cat="Pastas Premium">Pastas Premium</button>
+        <button class="filter-btn" data-cat="Acessórios">Acessórios</button>
+        <button class="filter-btn" data-cat="Jogos">Jogos</button>
+      </div>
+      <div class="contagem" id="contagem-spkids"></div>
+    </div>
+    <div class="product-grid" id="grid-spkids"></div>
+    <div class="vazio hidden" id="vazio-spkids">Nenhum produto encontrado.</div>
+  </section>
+
+  <!-- Lençol -->
+  <section class="tab-panel" id="panel-lencol">
+    <div class="panel-header">
+      <div class="search-wrap">
+        <input type="search" id="busca-lencol" placeholder="Buscar produto…" autocomplete="off">
+        <button class="clear-btn hidden" id="clear-lencol">✕</button>
+      </div>
+      <div class="contagem" id="contagem-lencol"></div>
+    </div>
+    <div class="product-grid" id="grid-lencol"></div>
+    <div class="vazio hidden" id="vazio-lencol">Nenhum produto encontrado.</div>
+  </section>
+
+  <!-- Embare -->
+  <section class="tab-panel" id="panel-embare">
+    <div class="panel-header">
+      <div class="search-wrap">
+        <input type="search" id="busca-embare" placeholder="Buscar produto…" autocomplete="off">
+        <button class="clear-btn hidden" id="clear-embare">✕</button>
+      </div>
+      <div class="contagem" id="contagem-embare"></div>
+    </div>
+    <div class="product-grid" id="grid-embare"></div>
+    <div class="vazio hidden" id="vazio-embare">Nenhum produto encontrado.</div>
+  </section>
+
+  <!-- Ki Kakau -->
+  <section class="tab-panel" id="panel-kikakau">
+    <div class="panel-header">
+      <div class="search-wrap">
+        <input type="search" id="busca-kikakau" placeholder="Buscar produto…" autocomplete="off">
+        <button class="clear-btn hidden" id="clear-kikakau">✕</button>
+      </div>
+      <div class="contagem" id="contagem-kikakau"></div>
+    </div>
+    <div class="product-grid" id="grid-kikakau"></div>
+    <div class="vazio hidden" id="vazio-kikakau">Nenhum produto encontrado.</div>
+  </section>
+
+  <!-- Kits -->
+  <section class="tab-panel" id="panel-kits">
+    <div class="panel-header">
+      <div class="search-wrap">
+        <input type="search" id="busca-kits" placeholder="Buscar produto…" autocomplete="off">
+        <button class="clear-btn hidden" id="clear-kits">✕</button>
+      </div>
+      <div class="contagem" id="contagem-kits"></div>
+    </div>
+    <div class="product-grid" id="grid-kits"></div>
+    <div class="vazio hidden" id="vazio-kits">Nenhum produto encontrado.</div>
+  </section>
+
+  <!-- Internet -->
+  <section class="tab-panel" id="panel-internet">
+    <div class="panel-header">
+      <div class="search-wrap">
+        <input type="search" id="busca-internet" placeholder="Buscar produto…" autocomplete="off">
+        <button class="clear-btn hidden" id="clear-internet">✕</button>
+      </div>
+      <div class="contagem" id="contagem-internet"></div>
+    </div>
+    <div class="product-grid" id="grid-internet"></div>
+    <div class="vazio hidden" id="vazio-internet">Em breve.</div>
+  </section>
+
+  <!-- Outros -->
+  <section class="tab-panel" id="panel-outros">
+    <div class="panel-header">
+      <div class="search-wrap">
+        <input type="search" id="busca-outros" placeholder="Buscar produto…" autocomplete="off">
+        <button class="clear-btn hidden" id="clear-outros">✕</button>
+      </div>
+      <div class="contagem" id="contagem-outros"></div>
+    </div>
+    <div class="product-grid" id="grid-outros"></div>
+    <div class="vazio hidden" id="vazio-outros">Nenhum produto encontrado.</div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
