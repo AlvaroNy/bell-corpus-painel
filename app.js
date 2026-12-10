@@ -939,7 +939,9 @@ const OUTROS = [
   },
   {
     nome: 'Trufas Display Sortido', cat: 'Doces',
-    fornecedores: [],
+    fornecedores: [
+      { nome: 'Custo', preco: 6.50 },
+    ],
     obs: 'Fornecedor: Ki Kakau – SP · Marcela (14) 99816-6861',
   },
 ];
