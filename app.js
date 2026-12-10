@@ -668,7 +668,7 @@ function cardSpkidsHtml(p) {
           <div class="preco-bloco-val">${R$(p.preco)}</div>
         </div>
       </div>
-      ${p.link ? `<div class="card-outros-obs"><a href="${p.link}" target="_blank" rel="noopener">Ver no site SPKids →</a></div>` : ''}
+      ${p.link && p.link.startsWith('https://') ? `<div class="card-outros-obs"><a href="${p.link}" target="_blank" rel="noopener noreferrer">Ver no site SPKids →</a></div>` : ''}
     </div>`;
 }
 
@@ -1150,7 +1150,7 @@ function renderContato(marca) {
     <div class="card-contato">
       <div class="card-contato-nome">${c.nome}</div>
       ${emailHtml}
-      <a href="${wa}" target="_blank" rel="noopener" class="card-contato-item whats">
+      <a href="${wa}" target="_blank" rel="noopener noreferrer" class="card-contato-item whats">
         <span class="contato-icon">💬</span> ${telBonito(c.tel)}
         <span class="whats-tag">WhatsApp</span>
       </a>
